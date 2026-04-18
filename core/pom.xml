@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+
+  <parent>
+    <groupId>com.geoservice.geo</groupId>
+    <artifactId>geo-parent</artifactId>
+    <version>${revision}</version>
+    <relativePath>../parent</relativePath>
+  </parent>
+
+  <artifactId>geo-core</artifactId>
+  <packaging>pom</packaging>
+
+  <name>Geo Core Aggregator</name>
+  <description>Aggregates business microservices</description>
+
+  <!-- Модули будут добавляться по мере создания -->
+  <!--
+  <modules>
+      <module>geo-service</module>
+      <module>map-service</module>
+      ...
+  </modules>
+  -->
+</project>
