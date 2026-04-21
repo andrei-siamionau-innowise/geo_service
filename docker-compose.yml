@@ -1,0 +1,28 @@
+version: '3.8'
+
+services:
+  # 1. База данных: PostgreSQL + PostGIS (+ pgRouting для оптимизации маршрутов)
+  db:
+    image: kartoza/postgis:16-3.4
+    container_name: geo_db
+    environment:
+      - POSTGRES_USER=geo_user
+      - POSTGRES_PASS=geo_password
+      - POSTGRES_DB=geo_db
+    ports:
+      - "5432:5432"
+    volumes:
+      - pg_data:/var/lib/postgresql
+    restart: unless-stopped
+
+  # 2. Тайл-сервер: Martin (рендерит векторные карты из PostGIS)
+  tileserver:
+    image: ghcr.io/maplibre/martin:latest
+    container_name: geo_tileserver
+    environment:
+      - DATABASE_URL=postgresql://geo_user:geo_password@db:5432/geo_db
+    ports:
+      - "3000:3000"
+    depends_on:
+      - db
+    restart: unless-stopped
