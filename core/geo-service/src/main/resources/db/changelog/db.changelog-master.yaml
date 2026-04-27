@@ -1,0 +1,15 @@
+databaseChangeLog:
+  - includeAll:
+      path: db/changelog/V0.0
+
+  - includeAll:
+      path: db/changelog/V0.1
+
+  - includeAll:
+      path: db/changelog/V0.2
+
+  - includeAll:
+      path: db/changelog/V0.3
+
+  - includeAll:
+      path: db/changelog/V0.4

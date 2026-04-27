@@ -17,12 +17,7 @@
   <name>Geo Core Aggregator</name>
   <description>Aggregates business microservices</description>
 
-  <!-- Модули будут добавляться по мере создания -->
-  <!--
   <modules>
-      <module>geo-service</module>
-      <module>map-service</module>
-      ...
+    <module>geo-service</module>
   </modules>
-  -->
 </project>

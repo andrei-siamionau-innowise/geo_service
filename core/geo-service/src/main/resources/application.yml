@@ -1,0 +1,25 @@
+spring:
+  application:
+    name: geo-service
+
+  datasource:
+    url: jdbc:postgresql://localhost:55432/geo_db
+    username: geo_user
+    password: geo_password
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    show-sql: true
+
+  liquibase:
+    enabled: true
+    change-log: classpath:db/changelog/db.changelog-master.yaml
+
+eureka:
+  client:
+    enabled: false
+
+server:
+  port: 8080

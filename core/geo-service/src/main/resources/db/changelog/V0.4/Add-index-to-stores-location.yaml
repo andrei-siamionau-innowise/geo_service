@@ -1,0 +1,13 @@
+databaseChangeLog:
+  - changeSet:
+      id: 005-add-index-to-stores-location
+      author: tim
+      changes:
+        - createIndex:
+            indexName: idx_stores_location
+            tableName: stores
+            columns:
+              - column:
+                  name: latitude
+              - column:
+                  name: longitude

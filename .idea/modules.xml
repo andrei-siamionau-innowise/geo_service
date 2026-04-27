@@ -3,6 +3,7 @@
   <component name="ProjectModuleManager">
     <modules>
       <module fileurl="file://$PROJECT_DIR$/geo-core.iml" filepath="$PROJECT_DIR$/geo-core.iml" />
+      <module fileurl="file://$PROJECT_DIR$/core/geo-service/geo-service.iml" filepath="$PROJECT_DIR$/core/geo-service/geo-service.iml" />
     </modules>
   </component>
 </project>

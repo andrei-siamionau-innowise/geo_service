@@ -1,0 +1,11 @@
+databaseChangeLog:
+  - changeSet:
+      id: 004-add-estimated-delivery-time-to-orders
+      author: tim
+      changes:
+        - addColumn:
+            tableName: delivery_orders
+            columns:
+              - column:
+                  name: estimated_delivery_time
+                  type: TIMESTAMP
